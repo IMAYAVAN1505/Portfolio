@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    background-color: #06152B;
+    color: #FFFFFF;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #06152B;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-[#091C35]/80 backdrop-blur-xl border border-white/10 rounded-2xl shadow-card transition-all duration-300;
+  }
+
+  .glass-card-hover {
+    @apply glass-card hover:border-[#00D9FF]/45 hover:shadow-neon-sm hover:-translate-y-1;
+  }
+
+  .btn-neon {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm text-[#06152B] bg-gradient-to-r from-[#00D9FF] to-[#287BFF] shadow-neon transition-all duration-300 hover:brightness-110 hover:scale-[1.02] active:scale-[0.98];
+  }
+
+  .btn-outline-neon {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm text-white border border-[#00D9FF]/40 bg-[#091C35]/60 backdrop-blur-md transition-all duration-300 hover:border-[#00D9FF] hover:bg-[#00D9FF]/10 hover:shadow-neon-sm;
+  }
+
+  .section-padding {
+    @apply py-20 md:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-[#00D9FF] via-[#5EA8FF] to-[#287BFF] bg-clip-text text-transparent;
+  }
+}
+
+/* Custom Dark Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #06152B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00D9FF, #287BFF);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00D9FF;
+}

@@ -1,0 +1,56 @@
+import {
+  Atom,
+  Award,
+  Briefcase,
+  Cloud,
+  Code2,
+  Compass,
+  Database,
+  FileCode,
+  GitBranch,
+  GitPullRequest,
+  Layers,
+  Mic,
+  Palette,
+  PenTool,
+  Rocket,
+  Server,
+  ShieldCheck,
+  Sparkles,
+  Terminal,
+  Trophy,
+  Users,
+  Webhook,
+  Zap,
+} from 'lucide-react';
+
+const ICON_MAP = {
+  Atom,
+  Award,
+  Briefcase,
+  Cloud,
+  Code2,
+  Compass,
+  Database,
+  FileCode,
+  GitBranch,
+  GitPullRequest,
+  Layers,
+  Mic,
+  Palette,
+  PenTool,
+  Rocket,
+  Server,
+  ShieldCheck,
+  Sparkles,
+  Terminal,
+  Trophy,
+  Users,
+  Webhook,
+  Zap,
+};
+
+export const DynamicIcon = ({ name, className = 'w-6 h-6' }) => {
+  const IconComponent = ICON_MAP[name] || Code2;
+  return <IconComponent className={className} />;
+};
